@@ -13,6 +13,18 @@ A place for my projects, experiments, and what I'm learning along the way.
 
 ---
 
+## Featured project
+
+### Internship Hub
+
+A responsive web app for tracking internship applications, statuses, deadlines, and opportunities.
+
+**Tech:** HTML, CSS, JavaScript, Local Storage
+
+[![View repository](https://img.shields.io/badge/View-Repository-4f63d8?style=for-the-badge)](https://github.com/aayushnepal1001-hue/internship-task-manager)
+
+---
+
 ## 📊 GitHub at a glance
 
 <div align="center">
